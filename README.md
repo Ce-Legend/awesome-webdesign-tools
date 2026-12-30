@@ -359,5 +359,11 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 
 ---
 
+
+### Typography & Printable Lettering Tools
+
+- [Bubble Letter Generator (CursiveGenerator.work)](https://cursivegenerator.work/bubble-letter-generator/) - Free client-side bubble letter maker using 6 open-source fonts with transparent PNG export, nonzero-union SVG cut files with rounded sticker offsets (Cricut/Silhouette ready), and copyable Unicode text.
+- [Printable Bubble Letters Studio](https://cursivegenerator.work/printable-bubble-letters/) - Ready-to-print hollow A-Z uppercase, lowercase, 0-9, and custom classroom banner PDF templates in US Letter and A4 (no signup or watermark).
+
 The list will grow over time! Have fun using it! ❤️✌️
 
